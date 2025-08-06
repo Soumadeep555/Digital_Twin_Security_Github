@@ -1,0 +1,28 @@
+,SSID,ID,MAC Address,RSSI,Channel,Band,Width,802.11,Max. Rate,Retries,WEP,WPA2,WPS,Vendor,Data,Management,Sent,Received,First seen,Last seen,Current State,BSSID
+0,[Hidden],8.0,A4:9B:CD:25:64:44,-80.0,6,2.4GHz,20.0,"g, n, ax",540.0,0.0,,PSK-CCMP,,Cisco Systems. Inc,0.0,24.0,24.0,0.0,28/02/2024 13:09,28/02/2024 13:11,Access Point,24.0
+1,[Hidden],24.0,1C:D1:E0:C2:AD:A4,-63.0,1,2.4GHz,20.0,"g, n, ax",540.0,0.0,,PSK-CCMP,,Cisco Systems. Inc,0.0,9.0,9.0,0.0,28/02/2024 13:11,28/02/2024 13:11,Access Point,9.0
+2,govroam,1.0,1C:D1:E0:C2:AD:A1,-53.0,1,2.4GHz,20.0,"g, n, ax",540.0,0.0,,MGT-CCMP,,Cisco Systems. Inc,0.0,35.0,35.0,0.0,28/02/2024 13:09,28/02/2024 13:11,Access Point,35.0
+3,eduroam,2.0,1C:D1:E0:C2:AD:A0,-55.0,1,2.4GHz,20.0,"g, n, ax",540.0,0.0,,MGT-CCMP,,Cisco Systems. Inc,0.0,35.0,35.0,0.0,28/02/2024 13:09,28/02/2024 13:11,Access Point,35.0
+4,WifiGuest,3.0,1C:D1:E0:C2:AD:A3,-55.0,1,2.4GHz,20.0,"g, n, ax",540.0,0.0,Open,,,Cisco Systems. Inc,0.0,35.0,35.0,0.0,28/02/2024 13:09,28/02/2024 13:11,Access Point,35.0
+5,STH-Green,4.0,1C:D1:E0:C2:AD:A2,-55.0,1,2.4GHz,20.0,"g, n, ax",540.0,0.0,,MGT-CCMP,,Cisco Systems. Inc,0.0,35.0,35.0,0.0,28/02/2024 13:09,28/02/2024 13:11,Access Point,35.0
+6,WifiGuest,5.0,A4:9B:CD:25:64:43,-78.0,6,2.4GHz,20.0,"g, n, ax",540.0,0.0,Open,,,Cisco Systems. Inc,0.0,35.0,35.0,0.0,28/02/2024 13:09,28/02/2024 13:11,Access Point,35.0
+7,STH-Green,6.0,A4:9B:CD:25:64:42,-78.0,6,2.4GHz,20.0,"g, n, ax",540.0,0.0,,MGT-CCMP,,Cisco Systems. Inc,0.0,35.0,35.0,0.0,28/02/2024 13:09,28/02/2024 13:11,Access Point,35.0
+8,govroam,25.0,A4:9B:CD:25:64:41,-76.0,6,2.4GHz,20.0,"g, n, ax",540.0,0.0,,MGT-CCMP,,Cisco Systems. Inc,0.0,11.0,11.0,0.0,28/02/2024 13:11,28/02/2024 13:11,Access Point,11.0
+9,eduroam,27.0,A4:9B:CD:25:64:40,-76.0,6,2.4GHz,20.0,"g, n, ax",540.0,0.0,,MGT-CCMP,,Cisco Systems. Inc,0.0,1.0,1.0,0.0,28/02/2024 13:11,28/02/2024 13:11,Access Point,1.0
+10,TP-Link_F11E,7.0,AC:15:A2:D4:F1:1E,-42.0,3+7,2.4GHz,40.0,"b, g, n",300.0,0.0,,PSK-CCMP,1.0,TP-Link Corporation Limited,0.0,35.0,35.0,0.0,28/02/2024 13:09,28/02/2024 13:11,Access Point,35.0
+11,STH-Green,9.0,1C:D1:E0:C2:2A:8D,-68.0,140,5GHz,20.0,"a, n, ac, ax",2268.0,0.0,,MGT-CCMP,,Cisco Systems. Inc,0.0,35.0,35.0,0.0,28/02/2024 13:09,28/02/2024 13:11,Access Point,35.0
+12,WifiGuest,10.0,1C:D1:E0:C2:2A:8C,-68.0,140,5GHz,20.0,"a, n, ac, ax",2268.0,0.0,Open,,,Cisco Systems. Inc,0.0,35.0,35.0,0.0,28/02/2024 13:09,28/02/2024 13:11,Access Point,35.0
+13,eduroam,11.0,1C:D1:E0:C2:2A:8F,-68.0,140,5GHz,20.0,"a, n, ac, ax",2268.0,0.0,,MGT-CCMP,,Cisco Systems. Inc,0.0,35.0,35.0,0.0,28/02/2024 13:09,28/02/2024 13:11,Access Point,35.0
+14,govroam,12.0,1C:D1:E0:C2:2A:8E,-69.0,140,5GHz,20.0,"a, n, ac, ax",2268.0,0.0,,MGT-CCMP,,Cisco Systems. Inc,0.0,35.0,35.0,0.0,28/02/2024 13:09,28/02/2024 13:11,Access Point,35.0
+15,TP-Link_F11E,13.0,AC:15:A2:D4:F1:1D,-42.0,36+40+44+48,5GHz,80.0,"a, n, ac",866.7,0.0,,PSK-CCMP,1.0,TP-Link Corporation Limited,0.0,35.0,35.0,0.0,28/02/2024 13:09,28/02/2024 13:11,Access Point,35.0
+20,[Hidden],26.0,AE:15:A2:E4:F1:1D,-50.0,36+40+44+48,5GHz,80.0,"a, n, ac",866.7,0.0,,PSK-CCMP,,TP-Link Corporation Limited,0.0,2.0,2.0,0.0,28/02/2024 13:11,28/02/2024 13:11,Access Point,2.0
+21,govroam,14.0,1C:D1:E0:C2:2A:81,-70.0,6,2.4GHz,20.0,"g, n, ax",540.0,0.0,,MGT-CCMP,,Cisco Systems. Inc,0.0,35.0,35.0,0.0,28/02/2024 13:09,28/02/2024 13:11,Access Point,35.0
+22,eduroam,15.0,1C:D1:E0:C2:2A:80,-66.0,6,2.4GHz,20.0,"g, n, ax",540.0,0.0,,MGT-CCMP,,Cisco Systems. Inc,0.0,35.0,35.0,0.0,28/02/2024 13:09,28/02/2024 13:11,Access Point,35.0
+23,WifiGuest,16.0,1C:D1:E0:C2:2A:83,-66.0,6,2.4GHz,20.0,"g, n, ax",540.0,0.0,Open,,,Cisco Systems. Inc,0.0,35.0,35.0,0.0,28/02/2024 13:09,28/02/2024 13:11,Access Point,35.0
+24,STH-Green,17.0,1C:D1:E0:C2:2A:82,-72.0,6,2.4GHz,20.0,"g, n, ax",540.0,0.0,,MGT-CCMP,,Cisco Systems. Inc,0.0,35.0,35.0,0.0,28/02/2024 13:09,28/02/2024 13:11,Access Point,35.0
+25,Lions_Den_5GHz,18.0,24:F5:A2:2F:15:0A,-79.0,36+40+44+48,5GHz,80.0,"a, n, ac",1300.05,0.0,,PSK-CCMP,,Belkin International Inc.,0.0,35.0,35.0,0.0,28/02/2024 13:09,28/02/2024 13:11,Access Point,35.0
+26,STH-Green,19.0,1C:D1:E0:C2:AD:AD,-65.0,64,5GHz,20.0,"a, n, ac, ax",2268.0,0.0,,MGT-CCMP,,Cisco Systems. Inc,0.0,35.0,35.0,0.0,28/02/2024 13:09,28/02/2024 13:11,Access Point,35.0
+27,WifiGuest,20.0,1C:D1:E0:C2:AD:AC,-65.0,64,5GHz,20.0,"a, n, ac, ax",2268.0,0.0,Open,,,Cisco Systems. Inc,0.0,35.0,35.0,0.0,28/02/2024 13:09,28/02/2024 13:11,Access Point,35.0
+28,eduroam,21.0,1C:D1:E0:C2:AD:AF,-65.0,64,5GHz,20.0,"a, n, ac, ax",2268.0,0.0,,MGT-CCMP,,Cisco Systems. Inc,0.0,35.0,35.0,0.0,28/02/2024 13:09,28/02/2024 13:11,Access Point,35.0
+29,govroam,22.0,1C:D1:E0:C2:AD:AE,-65.0,64,5GHz,20.0,"a, n, ac, ax",2268.0,0.0,,MGT-CCMP,,Cisco Systems. Inc,0.0,35.0,35.0,0.0,28/02/2024 13:09,28/02/2024 13:11,Access Point,35.0
+30,Lions_Den,23.0,24:F5:A2:2F:15:09,-61.0,1,2.4GHz,20.0,"g, n",216.7,0.0,,PSK-CCMP,,Belkin International Inc.,0.0,35.0,35.0,0.0,28/02/2024 13:09,28/02/2024 13:11,Access Point,35.0
